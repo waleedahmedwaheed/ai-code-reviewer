@@ -1,0 +1,13 @@
+{
+  "name": "ai-code-reviewer",
+  "version": "1.0.0",
+  "description": "AI-powered GitHub PR code reviewer",
+  "type": "module",
+  "scripts": {
+    "review": "node review_pr.js"
+  },
+  "dependencies": {
+    "openai": "^4.0.0",
+    "node-fetch": "^3.3.2"
+  }
+}
